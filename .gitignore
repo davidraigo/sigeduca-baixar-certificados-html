@@ -1,0 +1,26 @@
+# Dependências e builds
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+
+# Arquivos de ambiente e segredos
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.*
+
+# Dados exportados e temporários
+*.html
+*.pdf
+*.csv
+*.xlsx
+*.log
+.DS_Store
+Thumbs.db
+*.tmp
